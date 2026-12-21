@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-20T17:11:11.492209+00:00",
+  "generated_at": "2026-12-21T21:00:42.162252+00:00",
   "items": [
     {
       "series_id": "SOFR",
       "label": "SOFR",
       "unit": "%",
-      "value": 4.17,
-      "as_of": "2026-12-17",
-      "change": -0.01
+      "value": 4.18,
+      "as_of": "2026-12-18",
+      "change": 0.01
     },
     {
       "series_id": "BAMLC0A0CM",
       "label": "IG Corporate OAS",
       "unit": "%",
-      "value": 0.99,
-      "as_of": "2026-12-17",
-      "change": -0.04
+      "value": 0.97,
+      "as_of": "2026-12-18",
+      "change": -0.02
     },
     {
       "series_id": "BAMLH0A0HYM2",
       "label": "HY Corporate OAS",
       "unit": "%",
-      "value": 3.71,
-      "as_of": "2026-12-17",
-      "change": -0.18
+      "value": 3.65,
+      "as_of": "2026-12-18",
+      "change": -0.06
     },
     {
       "series_id": "DGS10",
