@@ -1,67 +1,67 @@
 {
-  "generated_at": "2026-12-23T18:56:29.599744+00:00",
+  "generated_at": "2026-12-24T18:39:10.581111+00:00",
   "items": [
     {
       "series_id": "SOFR",
       "label": "SOFR",
       "unit": "%",
-      "value": 4.17,
-      "as_of": "2026-12-22",
-      "change": 0.0
+      "value": 4.19,
+      "as_of": "2026-12-23",
+      "change": 0.02
     },
     {
       "series_id": "BAMLC0A0CM",
       "label": "IG Corporate OAS",
       "unit": "%",
-      "value": 0.97,
-      "as_of": "2026-12-22",
-      "change": 0.01
+      "value": 0.96,
+      "as_of": "2026-12-23",
+      "change": -0.01
     },
     {
       "series_id": "BAMLH0A0HYM2",
       "label": "HY Corporate OAS",
       "unit": "%",
-      "value": 3.58,
-      "as_of": "2026-12-22",
-      "change": 0.01
+      "value": 3.55,
+      "as_of": "2026-12-23",
+      "change": -0.03
     },
     {
       "series_id": "DGS10",
       "label": "10Y Treasury",
       "unit": "%",
       "value": 5.02,
-      "as_of": "2026-12-21",
-      "change": 0.04
+      "as_of": "2026-12-22",
+      "change": 0.0
     },
     {
       "series_id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.86,
-      "as_of": "2026-12-21",
-      "change": 0.05
+      "value": 4.85,
+      "as_of": "2026-12-22",
+      "change": -0.01
     }
   ],
   "yield_curve": [
     {
       "tenor": "2Y",
-      "value": 4.86,
-      "as_of": "2026-12-21"
+      "value": 4.85,
+      "as_of": "2026-12-22"
     },
     {
       "tenor": "5Y",
       "value": 4.86,
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-22"
     },
     {
       "tenor": "10Y",
       "value": 5.02,
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-22"
     },
     {
       "tenor": "30Y",
       "value": 5.41,
-      "as_of": "2026-12-21"
+      "as_of": "2026-12-22"
     }
   ],
   "unavailable": [
