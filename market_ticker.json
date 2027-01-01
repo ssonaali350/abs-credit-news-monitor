@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:45:22.876866+00:00",
+  "generated_at": "2027-01-01T19:44:32.282394+00:00",
   "items": [
     {
       "series_id": "SOFR",
@@ -29,39 +29,39 @@
       "series_id": "DGS10",
       "label": "10Y Treasury",
       "unit": "%",
-      "value": 5.07,
-      "as_of": "2026-12-29",
-      "change": 0.03
+      "value": 5.06,
+      "as_of": "2026-12-30",
+      "change": -0.01
     },
     {
       "series_id": "DGS2",
       "label": "2Y Treasury",
       "unit": "%",
-      "value": 4.85,
-      "as_of": "2026-12-29",
-      "change": 0.0
+      "value": 4.83,
+      "as_of": "2026-12-30",
+      "change": -0.02
     }
   ],
   "yield_curve": [
     {
       "tenor": "2Y",
-      "value": 4.85,
-      "as_of": "2026-12-29"
+      "value": 4.83,
+      "as_of": "2026-12-30"
     },
     {
       "tenor": "5Y",
-      "value": 4.89,
-      "as_of": "2026-12-29"
+      "value": 4.87,
+      "as_of": "2026-12-30"
     },
     {
       "tenor": "10Y",
-      "value": 5.07,
-      "as_of": "2026-12-29"
+      "value": 5.06,
+      "as_of": "2026-12-30"
     },
     {
       "tenor": "30Y",
-      "value": 5.46,
-      "as_of": "2026-12-29"
+      "value": 5.47,
+      "as_of": "2026-12-30"
     }
   ],
   "unavailable": [
